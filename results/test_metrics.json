@@ -1,0 +1,46 @@
+{
+  "setup": {
+    "processing": "normalized",
+    "features": "word_char_union",
+    "model": "logreg",
+    "params": {
+      "C": 1.0
+    }
+  },
+  "best": {
+    "macro_f1": 0.9448748062004906,
+    "accuracy": 0.944875
+  },
+  "baseline_raw_E1": {
+    "macro_f1": 0.9318733809283186,
+    "accuracy": 0.931875
+  },
+  "classification_report": {
+    "0": {
+      "precision": 0.9465495608531995,
+      "recall": 0.943,
+      "f1-score": 0.9447714464621164,
+      "support": 4000.0
+    },
+    "1": {
+      "precision": 0.9432129514321295,
+      "recall": 0.94675,
+      "f1-score": 0.9449781659388646,
+      "support": 4000.0
+    },
+    "accuracy": 0.944875,
+    "macro avg": {
+      "precision": 0.9448812561426645,
+      "recall": 0.9448749999999999,
+      "f1-score": 0.9448748062004906,
+      "support": 8000.0
+    },
+    "weighted avg": {
+      "precision": 0.9448812561426645,
+      "recall": 0.944875,
+      "f1-score": 0.9448748062004906,
+      "support": 8000.0
+    }
+  },
+  "darija_probe_accuracy": 0.65
+}
