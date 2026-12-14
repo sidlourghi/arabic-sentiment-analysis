@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+data/raw/
+data/processed/
+data/feedback.db
+.streamlit/secrets.toml
+*.joblib
+models/
+results/cv_results_quick.csv
+.ruff_cache/
+.env
+.env.local
+
+# AI coding assistant configuration (local-only, not for upload)
+.claude/
+CLAUDE.md
+.cursor/
+.windsurf/
+.aider*
+GEMINI.md
+AGENTS.md
+

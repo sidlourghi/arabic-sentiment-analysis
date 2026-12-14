@@ -1,0 +1,60 @@
+{
+  "candidates": [
+    {
+      "width": 0.05,
+      "low": 0.475,
+      "high": 0.525,
+      "coverage": 0.012875,
+      "in_band_accuracy": 0.5339805825242718,
+      "out_of_band_accuracy": 0.9444092693427883
+    },
+    {
+      "width": 0.1,
+      "low": 0.45,
+      "high": 0.55,
+      "coverage": 0.02503125,
+      "in_band_accuracy": 0.5355805243445693,
+      "out_of_band_accuracy": 0.9494855604346293
+    },
+    {
+      "width": 0.15,
+      "low": 0.425,
+      "high": 0.575,
+      "coverage": 0.037875,
+      "in_band_accuracy": 0.570957095709571,
+      "out_of_band_accuracy": 0.9536182928413668
+    },
+    {
+      "width": 0.2,
+      "low": 0.4,
+      "high": 0.6,
+      "coverage": 0.05175,
+      "in_band_accuracy": 0.5954106280193237,
+      "out_of_band_accuracy": 0.9578829422620617
+    },
+    {
+      "width": 0.25,
+      "low": 0.375,
+      "high": 0.625,
+      "coverage": 0.06421875,
+      "in_band_accuracy": 0.6175182481751825,
+      "out_of_band_accuracy": 0.9611955251294039
+    },
+    {
+      "width": 0.3,
+      "low": 0.35,
+      "high": 0.65,
+      "coverage": 0.0783125,
+      "in_band_accuracy": 0.641660015961692,
+      "out_of_band_accuracy": 0.9643995388892657
+    }
+  ],
+  "chosen": {
+    "width": 0.05,
+    "low": 0.475,
+    "high": 0.525,
+    "coverage": 0.012875,
+    "in_band_accuracy": 0.5339805825242718,
+    "out_of_band_accuracy": 0.9444092693427883
+  }
+}

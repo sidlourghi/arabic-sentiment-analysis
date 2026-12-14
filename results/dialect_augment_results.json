@@ -1,0 +1,27 @@
+{
+  "setup": {
+    "processing": "normalized",
+    "features": "word_char_union",
+    "model": "logreg",
+    "params": {
+      "C": 1.0
+    }
+  },
+  "cv_hard_only_E6": 0.9391231524012345,
+  "cv_hard_only_E6_std": 0.0026114155633261593,
+  "cv_hard_plus_dialect_E6": 0.9382800831705674,
+  "cv_hard_plus_darjasense_E6": 0.9381865465586434,
+  "cv_hard_plus_all_dialect_E6": 0.9389990605517013,
+  "mac_eval_n": 200,
+  "mac_eval_macro_f1_v1": 0.6198923028191321,
+  "mac_eval_macro_f1_v2": 0.7694235588972431,
+  "mac_eval_macro_f1_v3": 0.8049561151259033,
+  "darjasense_eval_n": 200,
+  "darjasense_eval_macro_f1_v1": 0.49874686716791977,
+  "darjasense_eval_macro_f1_v2": 0.6828644501278772,
+  "darjasense_eval_macro_f1_v3": 0.8299829982998299,
+  "darija_probe_accuracy_v2": 0.775,
+  "darija_probe_accuracy_v3": 0.775,
+  "adopted_version": "v3",
+  "adopted_for_app": true
+}
