@@ -15,7 +15,6 @@
 | 06 | [تحليل الأخطاء](lessons/06_error_analysis.md) | 30 د |
 | 07 | [اللهجات](lessons/07_dialects.md) | 25 د |
 | 08 | [التطبيق و GitHub](lessons/08_app_and_github.md) | 25 د |
-| 09 | [تحضير المقابلة](lessons/09_interview_prep.md) | 30 د |
 | 10 | [اجعله مشروعك](lessons/10_make_it_yours.md) | - (خطة أسبوع) |
 
 المجموع تقريبا 5 ساعات، موزعة كما تحب.
