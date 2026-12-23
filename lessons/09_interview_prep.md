@@ -8,7 +8,7 @@
 
 في المقابلات، السؤال الأصعب ليس "ماذا بنيت؟" بل "لماذا هذا الخيار بالذات؟" و"ماذا لو كان الخيار الآخر أفضل؟". هذا الدرس يجمع كل الأسئلة المتوقعة مع إجابات مبنية فعلا على نتائجك، لا على كلام عام.
 
-## الأسئلة (من القسم 11 في CLAUDE.md)
+## الأسئلة (من القسم 11 في مواصفات المشروع)
 
 <details>
 <summary>1. لماذا العربية أصعب من الإنجليزية في تصنيف النصوص؟</summary>
@@ -67,7 +67,7 @@ TF-IDF يزن كل كلمة بمدى تكرارها في مستند واحد (TF
 - **"لماذا لم تستخدم BERT أو نموذجا أحدث؟"** — "كان هدف المشروع قياس خط أساس بسيط ومفسَّر بالكامل أولا، قبل إضافة التعقيد. هذا سؤال واضح لما بعد هذا المشروع (انظر السؤال 9)."
 - **"النتيجة 0.9449 أليست منخفضة جدا نسبيا؟"** — "الرقم المهم ليس الرقم المطلق، بل الفرق المُقاس بعناية (0.9319 → 0.9449) ومصدر هذا الفرق (خصائص النص، لا التطبيع وحده) — وهذا هو السؤال الذي صمّم المشروع للإجابة عنه."
 
-## سطر الـ CV (مكتمل بأرقام حقيقية، القسم 10 من CLAUDE.md)
+## سطر الـ CV (مكتمل بأرقام حقيقية، القسم 10 من مواصفات المشروع)
 
 > **Arabic Sentiment Analysis without LLMs** (scikit-learn, pandas, Streamlit). Built a TF-IDF classifier for 40,000 Arabic hotel reviews reaching 0.9449 macro-F1; measured the effect of Arabic-specific normalisation (0.9319 → 0.9449) and character n-grams, analysed 60 errors by type (negation, mixed reviews, dialect, sarcasm), and augmented training with real Darija data (Moroccan MAC, then Algerian DarjaSense), raising held-out dialect macro-F1 from 0.50 to 0.83 (Algerian) and 0.62 to 0.81 (Moroccan) with no measured MSA regression. Local demo app. [أضف رابط GitHub هنا بعد النشر، الدرس 08]
 
